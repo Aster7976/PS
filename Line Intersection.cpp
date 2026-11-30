@@ -1,4 +1,4 @@
-bool intersect(pll a, pll b, pll c, pll d)
+bool inter(pll a, pll b, pll c, pll d)
 {
     ll c1 = ccw(a, b, c) * ccw(a, b, d);
     ll c2 = ccw(c, d, a) * ccw(c, d, b);
