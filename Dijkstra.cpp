@@ -6,7 +6,7 @@ void dijkstra()
     priority_queue<pll, vector<pll>, greater<>> pq;
 
     dist[st] = 0;
-    pq.push(dist[st], st});
+    pq.push({dist[st], st});
 
     while(!pq.empty())
     {
