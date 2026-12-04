@@ -1,3 +1,4 @@
+ll n;
 vector<ll> v(n);
 vector<vector<ll>> seg(n);
 
