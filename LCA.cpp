@@ -42,7 +42,7 @@ ll lca(ll u, ll v)
 
     if(u != v)
     {
-        for(ll i = log n - 1; i > 0; i--)
+        for(ll i = log n - 1; i >= 0; i--)
         {
             if(sp[u][i] == sp[v][i])
                 continue;
