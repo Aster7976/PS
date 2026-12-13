@@ -1,6 +1,5 @@
-class Edge
+struct Edge
 {
-public:
     ll to, rev, cap, cost;
 };
 
