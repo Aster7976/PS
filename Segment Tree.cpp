@@ -1,5 +1,5 @@
 ll n;
-vector<ll> seg(n);
+vector<ll> seg(4 * n);
 
 void update(ll cur, ll st, ll en, ll idx, ll val)
 {
