@@ -31,6 +31,9 @@ void kmp()
             j++;
 
         if(j == p.size())
+        {
             ans.push_back(i - p.size() + 2);
+            j = f[j - 1];
+        }
     }
 }
