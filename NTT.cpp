@@ -1,4 +1,4 @@
-void ntt(vector<Mint> a, bool inv)
+void ntt(vector<Mint>& a, bool inv)
 {
     ll n = a.size();
     ll j = 0;
