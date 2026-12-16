@@ -1,7 +1,7 @@
 ll n;
 vector<char> prime(n, true);
 
-void seive()
+void sieve()
 {   
     prime[1] = false;
 
