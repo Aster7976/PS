@@ -7,8 +7,5 @@ bool asort(pll a, pll b)
     if(ha != hb)
         return ha < hb;
 
-    if(c == 0)
-        return abs(a.F) + abs(a.S) < abs(b.F) + abs(b.S);
-
     return c > 0;
 }
