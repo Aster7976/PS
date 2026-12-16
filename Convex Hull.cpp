@@ -3,7 +3,8 @@ bool cmp(pll a, pll b)
     ll c = ccw(p[0], a, b);
 
     if(c == 0)
-        return a.F + a.S < b.F + b.S;
+        return abs(a.F - p[0].F) + abs(a.S - p[0].S)
+        < abs(b.F - p[0].F) + abs(b.S - p[0].S);
 
     return c > 0;
 }
