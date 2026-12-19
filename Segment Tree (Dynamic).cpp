@@ -23,7 +23,7 @@ void update(Node* cur, ll st, ll en, ll idx, ll val)
     if(!cur->r)
         cur->r = new Node();
 
-    ll m = (st + en) / 2;
+    ll m = (st + en) >> 1;
     update(cur->l, st, m, idx, val);
     update(cur->r, m + 1, en, idx, val);
     cur->sum = cur->l->sum + cur->r->sum;
@@ -40,7 +40,7 @@ ll query(Node* cur, ll st, ll en, ll l, ll r)
     if(l <= st && en <= r)
         return cur->sum;
 
-    ll m = (st + en) / 2;
+    ll m = (st + en) >> 1;
     ll lseg = query(cur->l, st, m, l, r);
     ll rseg = query(cur->r, m + 1, en, l, r);
     return lseg + rseg;
