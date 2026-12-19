@@ -19,9 +19,9 @@ void update(Node* cur, ll st, ll en, ll idx, ll val)
     }
 
     if(!cur->l)
-        cur->l = new Node();
+        cur->l = new Node;
     if(!cur->r)
-        cur->r = new Node();
+        cur->r = new Node;
 
     ll m = (st + en) >> 1;
     update(cur->l, st, m, idx, val);
