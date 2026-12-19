@@ -1,6 +1,5 @@
-class Node
+struct Node
 {
-public:
     Node* l = nullptr;
     Node* r = nullptr;
     ll sum = 0;
